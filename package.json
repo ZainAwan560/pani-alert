@@ -1,0 +1,21 @@
+{
+  "dependencies": {
+    "@google/generative-ai": "^0.21.0",
+    "leaflet": "^1.9.4",
+    "mongodb": "^8.0.0",
+    "next": "^15.1.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "description": "Paani Alert \u2014 Karachi water & rain reporting with Gemini AI triage. CodeStorm Karachi Hack Day 2026.",
+  "name": "paani-alert",
+  "private": true,
+  "scripts": {
+    "build": "next build",
+    "dev": "next dev",
+    "start": "next start",
+    "seed": "node scripts/seed.mjs"
+  },
+  "version": "1.0.0",
+  "type": "module"
+}
